@@ -121,7 +121,10 @@ jobs:
             script: dist
             files: |
               desktop/dist/*.exe
-          - os: macos-latest
+          # Mac Intel (9 déc.) : les Mac Apple Silicon de GitHub (macos-latest) étaient saturés, construction Mac annulée
+          # deux fois faute de machine ; l'appli n'a aucun module natif : electron-builder fait les deux versions (Intel et
+          # Apple Silicon) depuis un Mac Intel
+          - os: macos-15-intel
             name: macOS
             script: dist:mac
             files: |
