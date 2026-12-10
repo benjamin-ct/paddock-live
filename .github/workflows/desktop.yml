@@ -176,7 +176,17 @@ jobs:
         if: startsWith(env.RELEASE_TAG, 'v')
         shell: bash
         run: npm version "${RELEASE_TAG#v}" --no-git-tag-version --allow-same-version
-      - run: npm run ${{ matrix.script }}
+      # Mac de GitHub (10 déc.) : « hdiutil: couldn't eject disk2 - Resource busy » au démontage d'un .dmg (disque monté
+      # encore lu par Spotlight ou l'antivirus du Mac) : indexation coupée, et jusqu'à 3 essais de la construction
+      - if: runner.os == 'macOS'
+        run: sudo mdutil -a -i off || true
+      - shell: bash
+        run: |
+          n=1
+          until npm run ${{ matrix.script }}; do
+            if [ "$RUNNER_OS" != macOS ] || [ "$n" -ge 3 ]; then exit 1; fi
+            n=$((n + 1)); echo "::warning::Construction ratée (image disque occupée ?), essai $n sur 3"; sleep 30
+          done
         env:
           CSC_IDENTITY_AUTO_DISCOVERY: false
           EVS_ACCOUNT_NAME: ${{ secrets.EVS_ACCOUNT_NAME }}
