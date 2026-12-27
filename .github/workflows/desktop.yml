@@ -254,7 +254,8 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq ".[] | select(.draft and .tag_name == \"$RELEASE_TAG\") | .id" | while read -r id; do
             [ -n "$id" ] && gh api -X DELETE "repos/$GITHUB_REPOSITORY/releases/$id" && echo "Brouillon d'un essai précédent effacé ($id)"
           done
-          title="Paddock Live $RELEASE_TAG"
+          # Nom montré (shared/version-name.js du code) ; ancien code sans ce fichier : le numéro
+          title="Paddock Live $(node --input-type=module -e "import { versionName } from './shared/version-name.js'; process.stdout.write(versionName(process.argv[1]))" "$RELEASE_TAG" 2>/dev/null || printf %s "$RELEASE_TAG")"
           # Bêta : pré-version, jamais « la dernière version » (celle des mises à jour de tout le monde)
           if [ "$BETA" = true ]; then title="$title (bêta)"; kind=(--prerelease); latest=--latest=false; else kind=(); latest=--latest; fi
           shopt -s nullglob
