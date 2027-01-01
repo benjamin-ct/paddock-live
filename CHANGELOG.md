@@ -4,6 +4,118 @@ Toutes les nouveautés de Paddock Live, version par version. Chaque nouvelle ver
 sa section ici : elle est reprise telle quelle sur la page de la version (GitHub) et dans
 l'application (Réglages → À propos → Nouveautés).
 
+## v2.0.0 — 2027-01-01
+
+### Paddock Live 1.0 : toute nouvelle appli
+- L'appli de bureau et la version web sont entièrement refaites : nouvelle interface, nouvelle identité, en sombre ou en
+  clair, dans six langues (français, anglais, italien, espagnol, allemand, portugais du Brésil).
+- La numérotation repart de 1.0 : c'est bien la version la plus récente, après la 1.34. Les fichiers à télécharger
+  portent encore son numéro technique, 2.0.0.
+- Rien n'est perdu à la mise à jour : réglages, favoris, taille des fenêtres, connexion F1 TV, replays et
+  enregistrements sont repris. Seule la disposition du Direct repart une fois de celle par défaut ; tes dispositions
+  enregistrées restent.
+- Au premier lancement, un court écran d'accueil te demande ta langue et si tu veux partager des statistiques anonymes
+  (rien n'est coché d'avance).
+- La vue 3D de la carte n'est pas dans cette version : elle revient avec la 1.1, entièrement refaite.
+
+### Accueil, menu et recherche
+- Nouvel Accueil, le tableau de bord de la saison : le compte à rebours de la prochaine séance, le Grand Prix du moment,
+  tes favoris, les classements, le Jeu du jour et les dernières actus.
+- Un menu à gauche sur ordinateur, derrière un bouton au téléphone : toutes les pages à un clic, et les Réglages toujours
+  visibles en bas. Il se replie en icônes pour laisser la place au direct.
+- Recherche partout avec Ctrl+K (Cmd+K sur Mac) : une page, un réglage, un pilote, un Grand Prix, un point du règlement.
+- Pose ta question avec tes mots (« que se passe-t-il sous drapeau jaune ? ») : les points du règlement, les décisions
+  des commissaires ou les articles les plus proches s'affichent, avec leur source.
+
+### Direct
+- Un seul Direct, le même sur ordinateur, dans la version web et au téléphone : classement, circuit, direction de course et
+  radios, avec la télémétrie, les bagarres, le duel, l'analyse et le fil de course à un clic. Il s'ouvre dans la fenêtre
+  principale.
+- Les panneaux ont maintenant une place fixe, la même pour toutes les séances : on ne les déplace plus, on ne les
+  redimensionne plus. Tu choisis leurs onglets avec le bouton +, et chaque panneau s'ouvre toujours dans sa propre fenêtre,
+  sur un deuxième écran par exemple. Tes dispositions enregistrées gardent tes onglets et la place de tes fenêtres.
+- Classement plus clair : vues Course, Secteurs et Stratégie, et « Ma vue », avec les colonnes que tu veux dans l'ordre
+  que tu veux. En course, un trait montre où ressortirait ton pilote s'il s'arrêtait maintenant.
+- Pneus : l'âge passe en orange puis en rouge quand le relais approche, puis dépasse, le plus long relais fait ici l'an
+  dernier, et quand Pirelli et la FIA imposent une limite de tours.
+- Circuit : « Revoir » repasse les 30 dernières secondes sur la carte, avec un curseur, sans arrêter le reste (il faut
+  les positions GPS).
+- Drapeau rouge : l'heure de la reprise à ta montre et le temps qu'il reste, dès que la direction de course l'annonce.
+- « Ça finit à quelle heure, chez moi ? » : l'heure de fin estimée de la course, recalculée à chaque tour.
+- Radios d'équipe : le texte se surligne au fil des mots, et l'appli dit qui parle, le pilote ou l'ingénieur, quand on le
+  sait.
+- Messages de la direction de course traduits, avec la photo des pilotes cités et un lexique des termes de course.
+- « Je rattrape » (appli de bureau) : tu arrives en retard, une fenêtre résume ce que tu as manqué, jamais plus loin que
+  ton écran.
+- F2, F3 et F1 Academy en direct, aussi dans la version web.
+
+### Nouvelles pages et nouveaux outils
+- Mon écurie : le mur des stands de ton écurie, ses deux voitures côte à côte et ses dernières radios.
+- Fantasy F1 : recopie ton équipe du jeu officiel et suis une estimation de ses points pendant la course.
+- Bingo de course : neuf cases qui se cochent toutes seules, au rythme de ton écran.
+- Salon entre amis : des questions arrivent pendant la course, chacun répond, et le groupe a son classement.
+- Tours comparés (l'ancienne Comparaison) : la vitesse, le rapport ou le freinage d'un tour se dessinent aussi sur le
+  circuit.
+- Voiture de sécurité ou VSC : un tableau montre qui gagne à s'arrêter maintenant.
+- Énergie : une estimation de la recharge et de la batterie vide de chaque pilote.
+- Tous les tours d'une séance s'enregistrent dans un fichier pour tableur (CSV).
+
+### Replays
+- Les replays sont aussi dans la version web, au téléphone comme sur ordinateur : les Grands Prix avec ton abonnement F1
+  TV, la F2, la F3 et la F1 Academy sans compte.
+- « Tour… » t'emmène au tour de ton choix, les moments clés sont sur la barre, et un replay rechargé reprend à la même
+  seconde.
+- Les séances de F2, de F3 et de F1 Academy sont enregistrées toutes seules pendant les week-ends de course, même si tu
+  ne les as pas suivies.
+
+### Saison et actus
+- Page Grand Prix : tout le week-end sur un écran, avec le programme à ton heure, la grille, les Documents FIA, la météo,
+  les pneus et le pilote du jour. Rien ne dévoile un résultat sans clic.
+- « Comment on a gagné ici » : les relais et les pneus du podium des trois dernières courses sur le circuit.
+- Course au titre : les chances de chaque pilote (une estimation), et « Et si… ? » pour refaire la fin de saison
+  toi-même.
+- Écuries : un radar montre où chaque voiture est la plus rapide, et le duel des deux coéquipiers.
+- Essais d'hiver : tours, kilomètres et meilleurs temps de chaque écurie.
+- Archives et Carte de la F1 : la saison 2026 est là, avec Antonelli champion du monde, Madrid, Audi et Cadillac.
+- « Ta saison » suit ce que tu regardes, tu peux noter chaque course, et « Ton Wrapped » en fait des images et une vidéo à
+  partager à la fin de l'année.
+- Actu : les articles se lisent dans l'appli, traduits, avec la recherche et le tri par écurie ; la page est aussi dans
+  la version web.
+- Documents FIA : cherche un pilote par son nom ; la F2 et la F3 aussi, et les saisons depuis 2019.
+- Règlement plus visuel : une planche par thème, avec les chiffres de 2026.
+
+### Tes appareils
+- « Synchroniser mes appareils » : réglages, favoris, pronostics, « Ta saison », replays entamés… te suivent entre
+  l'appli de bureau et la version web. Relie-les avec un QR code, un code ou ton adresse e-mail, sans mot de passe.
+- Ta connexion F1 TV peut suivre aussi, chiffrée, avec ton accord pour chaque appareil.
+- « Tes appareils » montre tout ce qui est relié, et retire un appareil ou coupe tous les autres d'un coup.
+- Connexion à F1 TV dans l'appli de bureau : ton e-mail et ton mot de passe se tapent directement dans Paddock Live et ne
+  vont qu'à formula1.com, jamais sur nos serveurs.
+
+### Alertes
+- « Ton favori pendant les séances » (version web) : même écran éteint, ton téléphone te prévient quand ton pilote
+  s'arrête, abandonne ou se bat pour le podium.
+- Alertes de course aussi dans la version web, au rythme de ton délai TV.
+- Alertes des actualités : les grosses actus et tes favoris, ou rien, au choix.
+
+### Appli de bureau
+- Nouvel écran de mise à jour, avec les nouveautés et l'avancement. Chaque version est signée, et vérifiée avant d'être
+  installée.
+- Windows : plus de demande d'autorisation à chaque mise à jour. Si tu l'avais installée pour tous les utilisateurs
+  (dossier Program Files), désinstalle-la puis réinstalle-la une fois : tes réglages sont gardés.
+- Au choix dans Réglages → Application, coupés au départ : lancer Paddock Live avec l'ordinateur, le garder à côté de
+  l'heure quand on ferme la fenêtre, et montrer ta séance sur ton profil Discord.
+- Overlays pour ton stream (OBS Studio, Streamlabs, Meld) au nouveau look ; les adresses ne changent pas.
+
+### Et aussi
+- Version web plus rapide à ouvrir au téléphone.
+- Miles, degrés Fahrenheit et heure sur 12 h au choix (Réglages → Affichage → Unités et heure).
+- Le direct ne répond pas ? paddocklive.app/etat/ dit tout de suite si ça vient de la F1, de nos serveurs ou de chez toi.
+- Sécurité relue avant la sortie : appli, version web et serveur.
+- Accessibilité : contrastes renforcés, tout se fait au clavier, tableaux et graphiques lus par les lecteurs d'écran.
+- Paddock Live a son serveur Discord : le lien est en bas du menu.
+- Des centaines d'autres retouches, et de petites améliorations internes.
+
 ## v1.34.0 — 2026-11-20
 
 ### Nouvelle navigation
