@@ -4,6 +4,14 @@ Toutes les nouveautés de Paddock Live, version par version. Chaque nouvelle ver
 sa section ici : elle est reprise telle quelle sur la page de la version (GitHub) et dans
 l'application (Réglages → À propos → Nouveautés).
 
+## v2.0.1 — 2027-01-02
+
+### Connexion F1 TV
+- Quand les comptes F1 TV sont en panne chez la F1, « Renouveler maintenant » ne te déconnecte plus : l'appli le dit,
+  garde ta connexion et réessaie toute seule.
+- Si la F1 met vraiment fin à ta session, ta connexion sert jusqu'au bout, et l'appli te dit avant quelle date te
+  reconnecter.
+
 ## v2.0.0 — 2027-01-01
 
 ### Paddock Live 1.0 : toute nouvelle appli
